@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabriel Cruz | Experiencia y Servicios</title>
+  <link rel="stylesheet" href="uno.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO PRINCIPAL -->
+  <header class="main-header">
+    <div class="header-content">
+      <h1 class="header-title">Gabriel Cruz</h1>
+      <p class="header-subtitle">Experiencia & Servicios | Gestión Operativa y Encargado de Negocio</p>
+    </div>
+  </header>
+
+  <!-- CONTENEDOR PRINCIPAL -->
+  <main class="container">
+
+    <!-- DESCRIPCIÓN DE LA EXPERIENCIA -->
+    <section class="card scroll-effect">
+      <h2 class="card-title">Encargado de Local y Gestión Integral</h2>
+      <p class="card-text">
+        Desempeño y supervisión directa de operaciones comerciales en el rubro comercial y gastronómico. 
+        Liderazgo operativo enfocado en el cumplimiento eficaz de metas, optimización de servicios y control estricto de procesos.
+      </p>
+
+      <ul class="skills-list">
+        <li><strong>Atención al Cliente:</strong> Asistencia personalizada en local y atención telefónica/digital mediante celular.</li>
+        <li><strong>Manejo de Caja y Sistema:</strong> Control de flujo de efectivo, cobros, arqueos y administración del sistema de ventas y stock.</li>
+        <li><strong>Logística y Cadetería:</strong> Organización, despacho y seguimiento de pedidos con el personal de cadetería.</li>
+        <li><strong>Control de Producción e Inventario:</strong> Supervisión de stock, insumos y aseguramiento de calidad en procesos de producción.</li>
+        <li><strong>Supervisión de Personal:</strong> Asignación de tareas, liderazgo directivo y resolución de imprevistos operativos.</li>
+      </ul>
+    </section>
+
+    <!-- CARRUSEL DE IMÁGENES -->
+    <section class="card scroll-effect">
+      <h3 class="section-subtitle">EQUIPO DE TRABAAJO (24 DE DICIEMBRE)</h3>
+      
+      <!-- WRAPPER PADRE QUE MANTIENE LOS BOTONES FIJOS -->
+      <div class="carousel-wrapper">
+        
+        <!-- VENTANA MÓVIL DE IMÁGENES -->
+        <div class="carousel-container">
+          <div class="carousel-track" id="carouselTrack">
+            <div class="carousel-slide">
+              <img src="om1.jpeg" alt="Evidencia 1" onclick="openModal(this.src)">
+            </div>
+            <div class="carousel-slide">
+              <img src="om2.jpeg" alt="Evidencia 2" onclick="openModal(this.src)">
+            </div>
+          
+          </div>
+        </div>
+
+        <!-- BOTONES TOTALMENTE INDEPENDIENTES Y FIJOS -->
+        <button type="button" class="btn-carousel prev" id="btnPrev">‹</button>
+        <button type="button" class="btn-carousel next" id="btnNext">›</button>
+
+      </div>
+    </section>
+
+    <!-- CUADRÍCULA DE VIDEOS 2x2 (ADAPTADOS COMPLETOS Y CON AUDIO HABILITADO) -->
+    <section class="card scroll-effect">
+      <h3 class="section-subtitle">Demostración en Video</h3>
+      
+      <div class="video-grid">
+        <!-- Video 1 -->
+        <div class="video-item scroll-effect">
+          <video controls preload="metadata" playsinline>
+            <source src="vid/1er.mp4" type="video/mp4">
+            Tu navegador no soporta la reproducción de video.
+          </video>
+        </div>
+
+        <!-- Video 2 -->
+        <div class="video-item scroll-effect">
+          <video controls preload="metadata" playsinline>
+            <source src="vid/2do.mp4" type="video/mp4">
+            Tu navegador no soporta la reproducción de video.
+          </video>
+        </div>
+
+        <!-- Video 3 -->
+        <div class="video-item scroll-effect">
+          <video controls preload="metadata" playsinline>
+            <source src="vid/3ro.mp4" type="video/mp4">
+            Tu navegador no soporta la reproducción de video.
+          </video>
+        </div>
+
+       
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL DE IMAGEN A PANTALLA COMPLETA -->
+  <div class="modal hidden" id="imgModal" onclick="closeModal()">
+    <div class="modal-content">
+      <img id="modalImg" src="" alt="Imagen Ampliada">
+    </div>
+  </div>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="main-footer">
+    <p>© <span id="year"></span> Gabriel Cruz. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="uno.js"></script>
+</body>
+</html>
